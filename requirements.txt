@@ -1,0 +1,18 @@
+# Core
+langgraph
+langchain
+langchain-groq
+langchain-community
+
+# Tools / APIs
+tavily-python                # Tavily search for flights, hotels & places
+
+# Environment
+python-dotenv
+
+# UI
+streamlit
+
+# Dev / Testing
+pytest
+ipykernel                    # Jupyter notebook support
