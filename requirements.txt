@@ -6,6 +6,7 @@ langchain-community
 
 # Tools / APIs
 tavily-python                # Tavily search for flights, hotels & places
+airportsdata                 # Offline airport database (no API key needed)
 
 # Environment
 python-dotenv
