@@ -5,7 +5,6 @@ from langgraph.graph.message import add_messages
 
 
 class FlightResult(BaseModel):
-    airport: str = ""
     airline: str = ""
     departure: str = ""
     arrival: str = ""
