@@ -40,7 +40,7 @@ class TripState(BaseModel):
     end_date: str = ""
     budget: Optional[str] = None
     travelers: int = 1
-
+ 
     # Agent outputs
     airplane: list[FlightResult] = Field(default_factory=list)
     hotel: list[HotelResult] = Field(default_factory=list)
